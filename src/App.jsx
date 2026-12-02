@@ -4,7 +4,7 @@ import Home from './pages/Home';
 import PropertyDetail from './pages/PropertyDetail';
 import About from './pages/About';
 import Contact from './pages/Contact';
-
+import './App.css'
 function App() {
   return (
     <BrowserRouter>
